@@ -5,6 +5,12 @@
   <img src="https://raw.githubusercontent.com/Aksadio/Aksadio/main/chiptune-tracker-1920x1080.gif" alt="Chiptune Tracker" width="920">
 </div>
 
+
+<p align="center">
+  <img src="assets/world-map-pings.gif" alt="World Map Pings, animated ASCII art" width="720">
+</p>
+
+
 ## 👤 About Me
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
