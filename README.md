@@ -4,7 +4,7 @@
 
 
 <p align="center">
-  <img src="assets/world-map-pings.gif" alt="World Map Pings, animated ASCII art" width="1020">
+  <img src="assets/world-map-pings.gif" alt="World Map Pings, animated ASCII art" width="920">
 </p>
 
 
