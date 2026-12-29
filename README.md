@@ -10,6 +10,9 @@
 
 ## 👤 About Me
 
+[![committers.top badge](https://user-badge.committers.top/bangladesh/Aksadio.svg)](https://user-badge.committers.top/bangladesh/Aksadio)
+
+
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 <!-- 🖥️ TERMINAL INTRO SECTION                                                   -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
