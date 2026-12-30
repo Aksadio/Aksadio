@@ -41,7 +41,7 @@
 
 | Area | What I Work On |
 |------|----------------|
-| 🤖 AI | Claude AI, Google Ai, Prompt Engineering |
+| 🤖 AI | Claude AI, Google Ai |
 | 🌐 Web Dev | HTML, CSS, JavaScript |
 | 🐍 Python | Scripts, automation, CS50P problem sets |
 | 📊 Data | Kaggle | Cyber Security |
