@@ -28,7 +28,7 @@
 |--------| --------|
 | CS50P — Intro to Programming with Python | Ongoing |
 | Cyber Security — W3 | Ongoing |
-| AI Prompt Engineering | Ongoing |
+
 
 
 - 🚀 Currently solving problems on CS50x & CS50P
