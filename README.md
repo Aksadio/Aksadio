@@ -27,7 +27,7 @@
 | Course | Status |
 |--------| --------|
 | CS50P — Intro to Programming with Python | Ongoing |
-| Cyber Security — W3 | Ongoing |
+| Cyber Security — W3 & kc7 | Ongoing |
 
 
 
